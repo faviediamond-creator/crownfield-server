@@ -1,0 +1,19 @@
+# Crownfield Arena Build 100 — single-command production deployment.
+# Run from this folder: npx wrangler deploy
+name = "crownfield-arena-online"
+main = "worker/worker.js"
+compatibility_date = "2025-09-01"
+
+[assets]
+directory = "."
+not_found_handling = "404-page"
+binding = "ASSETS"
+run_worker_first = ["/peer", "/ws", "/match", "/health"]
+
+[[durable_objects.bindings]]
+name = "LOBBY"
+class_name = "Lobby"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Lobby"]

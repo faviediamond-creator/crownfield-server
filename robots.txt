@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /peer
+Disallow: /match
+Disallow: /ws
+Disallow: /health
+
+Sitemap: https://crownfield-arena-online.favourenimjoshua793.workers.dev/sitemap.xml

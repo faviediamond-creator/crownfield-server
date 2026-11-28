@@ -1,0 +1,12 @@
+.assetsignore
+node_modules/
+worker/
+scripts/
+wrangler.toml
+wrangler.backend.toml
+package.json
+package-lock.json
+deploy.sh
+deploy.ps1
+README.txt
+DEPLOY.txt
